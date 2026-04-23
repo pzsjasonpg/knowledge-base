@@ -1,0 +1,28 @@
+{
+    "title": "DevOps",
+    "tasks": [
+        {
+            "id": 1,
+            "name": "基础概念学习",
+            "subtasks": []
+        },
+        {
+            "id": 2,
+            "name": "核心技术掌握",
+            "subtasks": []
+        },
+        {
+            "id": 3,
+            "name": "实践项目练习",
+            "subtasks": []
+        },
+        {
+            "id": 4,
+            "name": "高级应用探索",
+            "subtasks": []
+        }
+    ],
+    "custom_notes": "",
+    "resources": [],
+    "learning_path": []
+}

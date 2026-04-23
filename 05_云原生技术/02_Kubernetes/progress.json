@@ -1,0 +1,84 @@
+{
+    "title": "Kubernetes",
+    "tasks": [
+        {
+            "id": 1,
+            "name": "基础概念学习",
+            "subtasks": [
+                {"name": "容器与容器编排", "completed": false},
+                {"name": "K8s集群架构：Master控制平面、Node工作节点", "completed": false},
+                {"name": "核心组件详解（apiserver、etcd、controller、scheduler、kubelet、kube-proxy）", "completed": false},
+                {"name": "最小调度单元 Pod 概念与原理", "completed": false},
+                {"name": "标签Label、选择器Selector", "completed": false}
+            ]
+        },
+        {
+            "id": 2,
+            "name": "核心技术掌握",
+            "subtasks": [
+                {"name": "工作负载：Deployment、StatefulSet、DaemonSet、Job/CronJob", "completed": false},
+                {"name": "服务网络：Service（4种类型）、Ingress网关", "completed": false},
+                {"name": "命名空间 Namespace 多租户隔离", "completed": false},
+                {"name": "配置管理：ConfigMap、Secret", "completed": false},
+                {"name": "持久化存储：Volume、PV、PVC、StorageClass", "completed": false},
+                {"name": "权限体系：RBAC、ServiceAccount、Role权限", "completed": false},
+                {"name": "Pod完整生命周期、容器探针", "completed": false},
+                {"name": "Service流量转发与kube-proxy原理", "completed": false},
+                {"name": "调度器原理：预选、优选、亲和性、污点容忍", "completed": false},
+                {"name": "资源限制 request/limit 调度与OOM机制", "completed": false},
+                {"name": "容器网络模型、CNI插件（Flannel/Calico）", "completed": false},
+                {"name": "有状态应用部署原理", "completed": false}
+            ]
+        },
+        {
+            "id": 3,
+            "name": "实践项目练习",
+            "subtasks": [
+                {"name": "滚动更新、版本回滚、副本扩缩容", "completed": false},
+                {"name": "HPA 自动水平弹性伸缩", "completed": false},
+                {"name": "集群高可用架构（多Master+etcd集群）", "completed": false},
+                {"name": "集群监控、指标采集、告警体系", "completed": false},
+                {"name": "日志收集、故障排查方法论", "completed": false},
+                {"name": "网络策略、安全隔离", "completed": false},
+                {"name": "基础环境搭建与资源部署实战", "completed": false},
+                {"name": "SpringBoot微服务K8s全流程部署", "completed": false},
+                {"name": "中间件（MySQL/Redis/Kafka）云原生部署", "completed": false},
+                {"name": "高可用集群搭建实战", "completed": false},
+                {"name": "大数据云原生专项：Spark/Flink on K8s", "completed": false},
+                {"name": "CI/CD自动化流水线集成", "completed": false}
+            ]
+        },
+        {
+            "id": 4,
+            "name": "高级应用探索",
+            "subtasks": [
+                {"name": "CRD 自定义资源", "completed": false},
+                {"name": "Operator 控制器原理与开发", "completed": false},
+                {"name": "服务网格 Istio 流量治理", "completed": false},
+                {"name": "多租户集群方案", "completed": false},
+                {"name": "GPU资源调度、异构算力管理", "completed": false},
+                {"name": "集群备份、升级、灾备", "completed": false},
+                {"name": "微服务云原生化改造", "completed": false},
+                {"name": "私有云/公有云平台底层底座", "completed": false},
+                {"name": "大数据统一资源调度混部", "completed": false},
+                {"name": "混合云纳管、边缘计算", "completed": false},
+                {"name": "AI大模型服务容器化部署", "completed": false},
+                {"name": "Serverless云原生架构", "completed": false}
+            ]
+        }
+    ],
+    "custom_notes": "Kubernetes是容器编排的标准平台，掌握它对于现代云原生开发至关重要。",
+    "resources": [
+        "Kubernetes官方文档",
+        "《Kubernetes权威指南》",
+        "Kubernetes in Action",
+        "Certified Kubernetes Administrator (CKA)认证学习资料"
+    ],
+    "learning_path": [
+        "基础概念学习",
+        "核心技术掌握",
+        "实践项目练习",
+        "高级应用探索",
+        "CKA认证准备"
+    ]
+}
