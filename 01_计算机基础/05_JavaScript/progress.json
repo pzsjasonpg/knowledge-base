@@ -1,0 +1,67 @@
+{
+    "title": "JavaScript",
+    "tasks": [
+        {
+            "id": 1,
+            "name": "基础概念学习",
+            "subtasks": [
+                {"name": "变量、类型与作用域", "completed": true},
+                {"name": "条件和循环", "completed": true},
+                {"name": "函数与闭包", "completed": false},
+                {"name": "原型链与继承", "completed": false},
+                {"name": "异步编程（回调、Promise、async/await）", "completed": false},
+                {"name": "ES6+ 新特性", "completed": false},
+                {"name": "JSON与数据操作", "completed": false}
+            ]
+        },
+        {
+            "id": 2,
+            "name": "核心技术掌握",
+            "subtasks": [
+                {"name": "模块化（CommonJS、ES Module）", "completed": false},
+                {"name": "事件循环与微任务/宏任务", "completed": false},
+                {"name": "正则表达式", "completed": false},
+                {"name": "错误处理与调试", "completed": false},
+                {"name": "浏览器API（DOM、Fetch、Storage）", "completed": false},
+                {"name": "Node.js基础（fs、path、http模块）", "completed": false}
+            ]
+        },
+        {
+            "id": 3,
+            "name": "实践项目练习",
+            "subtasks": [
+                {"name": "编写数据清洗与转换脚本", "completed": false},
+                {"name": "实现文件批量处理工具", "completed": false},
+                {"name": "编写REST API接口测试脚本", "completed": false},
+                {"name": "实现自动化数据导出工具", "completed": false},
+                {"name": "开发简单的CLI命令行工具", "completed": false},
+                {"name": "用Node.js抓取网页数据", "completed": false}
+            ]
+        },
+        {
+            "id": 4,
+            "name": "高级应用探索",
+            "subtasks": [
+                {"name": "TypeScript类型系统", "completed": false},
+                {"name": "Babel/Webpack构建工具链", "completed": false},
+                {"name": "Electron桌面应用", "completed": false},
+                {"name": "Node.js性能优化", "completed": false},
+                {"name": "微前端架构", "completed": false},
+                {"name": "Serverless云函数", "completed": false}
+            ]
+        }
+    ],
+    "custom_notes": "JavaScript作为通用工具语言，主要用于编写脚本工具、数据处理、自动化任务和辅助测试。Node.js是其在服务端的主要运行时。",
+    "resources": [
+        "MDN JavaScript文档",
+        "《JavaScript高级程序设计》",
+        "《你不知道的JavaScript》",
+        "Node.js官方文档"
+    ],
+    "learning_path": [
+        "基础语法与ES6+",
+        "异步编程与模块化",
+        "Node.js工具脚本实践",
+        "TypeScript工程化"
+    ]
+}

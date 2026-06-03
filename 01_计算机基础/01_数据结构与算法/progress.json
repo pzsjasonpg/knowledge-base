@@ -5,26 +5,74 @@
             "id": 1,
             "name": "基础概念学习",
             "subtasks": [
-                {"name": "学习数组", "completed": false}
+                {"name": "数组", "completed": false},
+                {"name": "链表（单链表、双链表、循环链表）", "completed": false},
+                {"name": "栈", "completed": false},
+                {"name": "队列（普通队列、循环队列、双端队列）", "completed": false},
+                {"name": "哈希表/散列表", "completed": false},
+                {"name": "树（二叉树、二叉搜索树、平衡二叉树）", "completed": false},
+                {"name": "堆（最大堆、最小堆）", "completed": false},
+                {"name": "图（有向图、无向图、图的遍历）", "completed": false},
+                {"name": "排序算法（冒泡、快排、归并、堆排序）", "completed": false},
+                {"name": "查找算法（二分查找、哈希查找）", "completed": false},
+                {"name": "字符串匹配算法", "completed": false},
+                {"name": "递归与回溯思想", "completed": false}
             ]
         },
         {
             "id": 2,
             "name": "核心技术掌握",
-            "subtasks": []
+            "subtasks": [
+                {"name": "时间复杂度与空间复杂度分析", "completed": false},
+                {"name": "动态规划", "completed": false},
+                {"name": "贪心算法", "completed": false},
+                {"name": "分治算法", "completed": false},
+                {"name": "图的遍历（BFS、DFS）", "completed": false},
+                {"name": "最短路径算法（Dijkstra、Floyd）", "completed": false},
+                {"name": "最小生成树（Prim、Kruskal）", "completed": false},
+                {"name": "并查集", "completed": false},
+                {"name": "字典树Trie", "completed": false},
+                {"name": "布隆过滤器", "completed": false}
+            ]
         },
         {
             "id": 3,
             "name": "实践项目练习",
-            "subtasks": []
+            "subtasks": [
+                {"name": "LeetCode热题100刷题", "completed": false},
+                {"name": "手写常用排序算法", "completed": false},
+                {"name": "实现LRU缓存淘汰算法", "completed": false},
+                {"name": "实现表达式求值计算器", "completed": false},
+                {"name": "实现简易搜索引擎（倒排索引）", "completed": false},
+                {"name": "实现图数据库基础存储引擎", "completed": false}
+            ]
         },
         {
             "id": 4,
             "name": "高级应用探索",
-            "subtasks": []
+            "subtasks": [
+                {"name": "红黑树原理与应用", "completed": false},
+                {"name": "B+树原理与数据库索引", "completed": false},
+                {"name": "跳表原理与Redis应用", "completed": false},
+                {"name": "一致性哈希算法与分布式缓存", "completed": false},
+                {"name": "LSM树与存储引擎", "completed": false},
+                {"name": "位图算法与大数据去重", "completed": false}
+            ]
         }
     ],
-    "custom_notes": "",
-    "resources": [],
-    "learning_path": []
+    "custom_notes": "数据结构与算法是计算机科学的核心基础，也是后台开发和大数据技术的基础。建议配合LeetCode刷题巩固理解。",
+    "resources": [
+        "《算法导论》",
+        "《数据结构与算法分析》",
+        "LeetCode（Hot 100 + 精选算法题）",
+        "《剑指Offer》",
+        "hello-algo（图解算法）在线教程"
+    ],
+    "learning_path": [
+        "基础数据结构学习",
+        "核心算法思想掌握",
+        "LeetCode刷题实战",
+        "高级数据结构与工程应用",
+        "竞赛与面试冲刺"
+    ]
 }

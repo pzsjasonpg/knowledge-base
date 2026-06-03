@@ -1,0 +1,107 @@
+# 条件
+
+## if
+```
+// syntax
+if (condition) {
+  //this part of code runs for truthy condition
+}
+```
+
+```
+// syntax
+if (condition) {
+  // this part of code runs for truthy condition
+} else {
+  // this part of code runs for false condition
+}
+```
+
+```
+// syntax
+if (condition) {
+     // code
+} else if (condition) {
+   // code
+} else {
+    //  code
+
+}
+```
+
+## switch
+```
+switch(caseValue){
+  case 1:
+    // code
+    break
+  case 2:
+   // code
+   break
+  case 3:
+   // code
+   break
+  default:
+   // code
+}
+```
+
+## 三目运算符
+```
+let isRaining = true
+isRaining
+  ? console.log('You need a rain coat.')
+  : console.log('No need for a rain coat.')
+```
+
+# 循环
+
+break 语句用于跳出循环，继续执行循环外部的代码。
+continue 语句用于跳过当前循环迭代，继续执行下一次循环。
+
+## for
+```
+// For loop structure
+for(initialization, condition, increment/decrement){
+  // code goes here
+}
+```
+例子
+```
+for(let i = 0; i < 10; i++){
+  console.log(i)
+}
+```
+
+
+## for...of
+如果我们不关心数组中每个元素的索引，这对遍历数组来说非常简单。
+```
+for (const element of arr) {
+  // code goes here
+}
+```
+
+
+## while
+```
+let i = 0
+while (i <= 5) {
+  console.log(i)
+  i++
+}
+
+// 0 1 2 3 4 5
+```
+
+## do-while
+```
+let i = 0
+do {
+  console.log(i)
+  i++
+} while (i <= 5)
+
+// 0 1 2 3 4 5
+```
+
